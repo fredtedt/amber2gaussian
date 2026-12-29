@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/usr/bin/env python3
 """ 
     Converts AMBER NetCDF files into Gaussian inputs. 
     Written by Mariano Curti, Institut Català d'Investigació Química.

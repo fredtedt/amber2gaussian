@@ -1,0 +1,2 @@
+# With CRLF, Linux cannot run the script directly
+amber2gaussian.py text eol=lf
